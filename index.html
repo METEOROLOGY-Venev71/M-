@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Венёв | Метеодневник</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0b1220;
+            color: #e8f1ff;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background: #111d30;
+            padding: 25px 20px;
+            border-bottom: 2px solid #2584c7;
+        }
+
+        header h1 {
+            color: #55baff;
+            font-size: 27px;
+        }
+
+        header p {
+            color: #a9bdd3;
+            margin-top: 7px;
+        }
+
+        nav {
+            background: #15243a;
+            padding: 15px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        nav a {
+            color: #d8eaff;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #55baff;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 25px 15px;
+        }
+
+        .welcome {
+            background: #14253c;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            border-left: 4px solid #38aaff;
+        }
+
+        .welcome h2 {
+            margin-bottom: 12px;
+            color: #55baff;
+        }
+
+        .welcome p {
+            color: #bdcce0;
+            line-height: 1.6;
+        }
+
+        .section-title {
+            margin: 25px 0 15px;
+            color: #55baff;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+        }
+
+        .card {
+            background: #15243a;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid #263d59;
+        }
+
+        .card h3 {
+            margin-bottom: 12px;
+            color: #70c4ff;
+        }
+
+        .card p {
+            color: #b6c8dc;
+            line-height: 1.5;
+        }
+
+        .map-placeholder {
+            background: #101e32;
+            border: 1px dashed #4389ba;
+            border-radius: 10px;
+            padding: 45px 15px;
+            text-align: center;
+            color: #8db9dc;
+            margin-top: 15px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+            background: #111d30;
+            color: #8199b5;
+            font-size: 13px;
+        }
+
+        @media (max-width: 500px) {
+            header h1 {
+                font-size: 22px;
+            }
+
+            nav {
+                gap: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>🌩️ Венёв | Метеодневник</h1>
+        <p>Наблюдаем. Анализируем. Документируем.</p>
+    </header>
+
+    <nav>
+        <a href="#home">Главная</a>
+        <a href="#weather">Погода</a>
+        <a href="#radar">Радар</a>
+        <a href="#archive">Архив</a>
+        <a href="#storms">Штормспоттинг</a>
+    </nav>
+
+    <main>
+
+        <section class="welcome" id="home">
+            <h2>Метеорологический центр Венёва</h2>
+            <p>
+                Добро пожаловать на сайт «Венёв | Метеодневник».
+                Здесь собираются метеорологические данные,
+                радарные изображения и результаты наблюдений
+                за опасными погодными явлениями.
+            </p>
+        </section>
+
+        <h2 class="section-title" id="weather">
+            Метеорологический мониторинг
+        </h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>🌡️ Температура</h3>
+                <p>Раздел для текущих температурных данных.</p>
+            </div>
+
+            <div class="card">
+                <h3>💨 Ветер</h3>
+                <p>Скорость, направление и порывы ветра.</p>
+            </div>
+
+            <div class="card">
+                <h3>🌧️ Осадки</h3>
+                <p>Мониторинг осадков и их интенсивности.</p>
+            </div>
+
+            <div class="card">
+                <h3>⛈️ Опасные явления</h3>
+                <p>Грозы, шквалы, град и смерчи.</p>
+            </div>
+
+        </div>
+
+        <h2 class="section-title" id="radar">
+            📡 Радарный мониторинг ДМРЛ
+        </h2>
+
+        <div class="map-placeholder">
+            Здесь будут размещаться радарные снимки ДМРЛ.
+            <br><br>
+            Источник данных будет подключён позднее.
+        </div>
+
+        <h2 class="section-title" id="archive">
+            📁 Архив наблюдений
+        </h2>
+
+        <div class="card">
+            <h3>Метеорологический архив</h3>
+            <p>
+                Здесь будут храниться отчёты о грозах,
+                шквалах, суперъячейках и других явлениях.
+            </p>
+        </div>
+
+        <h2 class="section-title" id="storms">
+            🌪️ Штормспоттинг
+        </h2>
+
+        <div class="card">
+            <h3>Наблюдения за штормами</h3>
+            <p>
+                Анализ атмосферных условий, визуальные
+                наблюдения и документирование опасных явлений.
+            </p>
+        </div>
+
+    </main>
+
+    <footer>
+        Венёв | Метеодневник © 2026
+        <br><br>
+        Частный метеорологический проект.
+    </footer>
+
+</body>
+</html>
